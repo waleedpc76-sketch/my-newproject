@@ -259,6 +259,31 @@
     .link-btn { display: inline-block; padding: 8px 14px; border-radius: var(--radius-sm); background: var(--primary); color: #fff; text-decoration: none; font-size: 0.8rem; font-weight: 700; white-space: nowrap; }
     .link-btn:hover { background: var(--primary-hover); }
     .danger-link { background: none; border: none; color: var(--danger); font-family: inherit; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
+      /* ===== إصلاح خروج النصوص من البطاقات ===== */
+    .device-card { min-width: 0; }
+
+    .specs-mini {
+      min-width: 0;
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .specs-mini-row { min-width: 0; }
+
+    .specs-mini-row .v {
+      min-width: 0;
+      flex: 1;
+    }
+
+    /* ===== شبكة البطاقات تتكيف بدون ما تتمدد ===== */
+    .devices-grid {
+      grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    }
+
+    /* ===== تضييق عرض الصفحة على الكمبيوتر ===== */
+    .header-inner,
+    main {
+      max-width: 1120px;
+    }
   </style>
 </head>
 <body>
